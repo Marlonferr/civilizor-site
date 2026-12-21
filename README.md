@@ -26,5 +26,3 @@ Exemplos:
 - produto.html?id=c-key
 - produto.html?id=c-dev
 
-Observação:
-O SVG enviado foi usado como referência de composição/estrutura, enquanto o código implementa a interface com HTML/CSS/JS para que você consiga estudar e alterar o projeto.
